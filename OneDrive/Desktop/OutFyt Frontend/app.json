@@ -1,0 +1,29 @@
+{
+  "expo": {
+    "name": "Outfyt",
+    "slug": "outfyt",
+    "version": "1.0.0",
+    "scheme": "myapp",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "com.stylit.outfyt"
+    },
+    "web": {},
+    "plugins": [
+      "expo-location",
+      "expo-notifications"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "your-project-id-here"
+      }
+    }
+  }
+}
